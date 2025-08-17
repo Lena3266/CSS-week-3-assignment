@@ -1,0 +1,21 @@
+p {
+    background-color:cadetblue
+    color:aquamarine
+}
+h2 {
+    background-color: bisque;
+    color: brown;
+}
+main {
+    background-color: red;
+    font-weight: lighter;
+    text-transform: uppercase;
+}
+.section-text {
+    font-size: 15px;
+    color: aqua;
+    text-align: right;
+}
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+}
